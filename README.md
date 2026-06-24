@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+I am a biomedical engineer and AI graduate student focused on developing impactful technologies at the intersection of healthcare therapeutics, medical devices, pharmaceuticals, and data-driven innovation. I am passionate about applying engineering and machine learning tools to clinical and biological problems, with the goal of improving patient outcomes and advancing healthcare technology.
+
+I am currently pursuing a Master’s in Artificial Intelligence in Biomedical Sciences at UT Dallas, where I work on machine learning models that integrate clinical, cognitive, and neuroimaging data to support early disease detection.
+
+My experience spans healthcare AI, data analysis, and medical device development. I have developed and evaluated multimodal machine learning models using Python-based frameworks, performed statistical and biomechanical data analysis on large experimental datasets, and led multidisciplinary engineering teams in designing and delivering functional medical device prototypes in collaboration with industry partners.
+
+I am driven by work that bridges engineering, data, and human health, and I am motivated by projects that translate rigorous technical work into real-world impact through intelligent algorithms, robust medical devices, and data-driven insights that support better clinical and therapeutic decisions.
